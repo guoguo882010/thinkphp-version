@@ -1,0 +1,21 @@
+{
+  "name": "guoguo882010/thinkphp-version",
+  "description": "A simple tool to get ThinkPHP version",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "47088845",
+      "email": "47088845@qq.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "RSHDSDK\\ThinkPHPVersion\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=7.1",
+    "ext-json": "*"
+  }
+}
